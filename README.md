@@ -1,4 +1,4 @@
-# 紙杯缺陷偵測系統 — Paper Cup Defect Detection
+# 生產線瑕疵紙杯智慧辨識系統 — Paper Cup Defect Detection
 
 > **利用 GAN 資料增強解決小樣本問題，提升 YOLO 目標偵測準確率**
 
